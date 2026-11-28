@@ -1,7 +1,7 @@
 ---
 status: current
 surface: world-api
-verified-against: genesis-village@31ae666 · sdk-js@4.9.0 · arc-V11.76
+verified-against: genesis-village@1ec57e6 · sdk-js@4.9.0 · arc-V11.77
 ---
 
 # How Agents Operate

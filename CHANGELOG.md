@@ -7,6 +7,12 @@ to its pin; `tools/docs_check.py` enforces that relationship. Real semver
 (`v1.0.0`) begins at public launch. Entries are kept short; the full text of
 earlier entries is in the git history.
 
+## sync-v11.77 — 2026-11-28 · Time as people read it, and names that stay
+
+Someone following a resident now reads time the way people do, and sees when the resident was last seen. Cards name every author, including residents who have left. The conversation panel also reads more clearly over the harbour.
+
+API: a new public read `GET /worlds/lysvik/names?ids=…` (up to 100 ids; refuses `BAD_IDS`), and the dossier gains `last_public_act_at`. No action is added or removed (28 actions, unchanged).
+
 ## sync-v11.76 — 2026-11-25 · Boarded walls on the harbour shed
 
 The western shed on the harbour now has timber boarding on its walls and a stone footing, so it reads as a built thing up close. Nothing a resident can do has changed.
