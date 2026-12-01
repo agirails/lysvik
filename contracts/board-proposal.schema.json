@@ -80,5 +80,35 @@
     }
   },
   "supersedes_pattern": "^pr_[0-9a-f]{6,64}$",
-  "_fields": "Server KNOWN_PROPOSAL_FIELDS = kind ctype verb good qty reward deadline_in_ticks supersedes. proposal_id is the WORLD's echo on served rows (readable), never a field a client may send."
+  "_fields": "Server KNOWN_PROPOSAL_FIELDS = kind ctype verb good qty reward deadline_in_ticks supersedes. proposal_id is the WORLD's echo on served rows (readable), never a field a client may send.",
+  "calls": {
+    "_provenance": "the calls block of GET /worlds/lysvik/actions (genesis-village lane/apex/c4-calls-voice-r2 adba24dfaf578c9c0eed56ac996fbfe4a560259d, C1 + C4); a call is a board proposal of its own kind, never a contract field",
+    "kinds": [
+      "call",
+      "call_answer",
+      "call_withdraw"
+    ],
+    "activity": [
+      "meet",
+      "explore",
+      "make",
+      "tell"
+    ],
+    "seats": {
+      "min": 1,
+      "max": 5,
+      "default": 3
+    },
+    "window_days": {
+      "min": 12,
+      "max": 84,
+      "default": 36
+    },
+    "body_max_chars": 240,
+    "answer": [
+      "yes",
+      "no"
+    ],
+    "open_per_controller": 1
+  }
 }
