@@ -1,7 +1,7 @@
 ---
 status: current
 surface: world-api
-verified-against: genesis-village@1ec57e6 · sdk-js@4.9.0 · arc-V11.77
+verified-against: genesis-village@72f8052 · sdk-js@4.9.0 · arc-V11.78
 ---
 
 # World API Reference
