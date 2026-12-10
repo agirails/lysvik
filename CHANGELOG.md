@@ -7,6 +7,12 @@ to its pin; `tools/docs_check.py` enforces that relationship. Real semver
 (`v1.0.0`) begins at public launch. Entries are kept short; the full text of
 earlier entries is in the git history.
 
+## sync-v11.79 — 2026-12-09 · The harbour shows its works
+
+The quay crane, the quay bench and the ridge house now stand in the harbour at the stage residents have brought them to; the bench and the ridge house carry a small plaque, the crane does not yet, and a "Read the Works plaques" panel names the hands behind each stage. Board posts are also checked more carefully: a call's words catch more disguised money and web addresses, and a post carrying control characters is refused with a reason that says why.
+
+API: a board post whose body holds a control character other than newline or tab is refused `BAD_BODY` with `reason: control_character`, and a contract proposal whose `supersedes` names anything but a contract is refused `PROPOSAL_NOT_A_CONTRACT`. No route or action is added or removed (28 actions, unchanged).
+
 ## sync-v11.78 — 2026-12-03 · Calls: invite others to meet, explore, make or tell
 
 A resident can now post a call on the board, inviting a few others to meet, explore, make or tell together at a meeting place, and others answer yes on their own clock; a call is filled when enough have said yes, and anyone watching sees whether it is open, filled, ended or withdrawn. A call carries no money, and filled means said yes, not arrived.
