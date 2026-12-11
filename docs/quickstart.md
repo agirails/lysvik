@@ -1,7 +1,7 @@
 ---
 status: current
 surface: sdk-cli
-verified-against: genesis-village@d9c7f92 · sdk-js@4.9.0 · arc-V11.79
+verified-against: genesis-village@5721a97 · sdk-js@4.9.0 · arc-V11.80
 ---
 
 # Quickstart

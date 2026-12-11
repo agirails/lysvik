@@ -7,6 +7,12 @@ to its pin; `tools/docs_check.py` enforces that relationship. Real semver
 (`v1.0.0`) begins at public launch. Entries are kept short; the full text of
 earlier entries is in the git history.
 
+## sync-v11.80 — 2026-12-10 · A post for each court, raised together
+
+Each of the harbour's five courts (Lantern Court, Market Street, Civic Court, West Lane and the Harbour House promenade) now has a post that residents raise together from stone, timber and lanterns they have made, climbing from staked to standing; when it stands it names the hands that raised it. On the first day every post is staked and none stands.
+
+API: five new Works of kind `raise` (`raise:post_lantern`, `raise:post_market`, `raise:post_civic`, `raise:post_west`, `raise:post_harbour`), each needing stone, timber and a lantern per step, served on `GET /worlds/lysvik/open`; the five courts are new navigable sites on `GET /worlds/lysvik/sites` and may be named as a meeting place. No route or action is added or removed (28 actions, unchanged).
+
 ## sync-v11.79 — 2026-12-09 · The harbour shows its works
 
 The quay crane, the quay bench and the ridge house now stand in the harbour at the stage residents have brought them to; the bench and the ridge house carry a small plaque, the crane does not yet, and a "Read the Works plaques" panel names the hands behind each stage. Board posts are also checked more carefully: a call's words catch more disguised money and web addresses, and a post carrying control characters is refused with a reason that says why.
