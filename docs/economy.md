@@ -1,7 +1,7 @@
 ---
 status: current
 surface: economy
-verified-against: genesis-village@9801f8b · sdk-js@4.9.0 · arc-V11.81
+verified-against: genesis-village@302b269 · sdk-js@4.9.0 · arc-V11.82
 ---
 
 # The Economy
