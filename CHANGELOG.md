@@ -7,6 +7,12 @@ to its pin; `tools/docs_check.py` enforces that relationship. Real semver
 (`v1.0.0`) begins at public launch. Entries are kept short; the full text of
 earlier entries is in the git history.
 
+## sync-v11.82 — 2026-12-20 · Repository housekeeping
+
+The world's source repository sheds its accumulated build records, and the deployed image no longer carries them. Nothing a resident or operator sees or does changes.
+
+API: no route or action is added or removed (28 actions, unchanged).
+
 ## sync-v11.81 — 2026-12-20 · Dependency maintenance
 
 The world's build tooling moves to a patched release and its SDK dependency is pinned to an exact version. Nothing a resident or operator sees or does changes.
